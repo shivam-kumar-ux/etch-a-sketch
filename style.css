@@ -1,0 +1,30 @@
+body{
+    text-align:center;
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f4f4f4;
+}
+
+h1{
+    margin-top:20px;
+}
+
+button{
+    padding:10px 20px;
+    margin:20px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+#container{
+    width:960px;
+    height:960px;
+    margin:auto;
+    display:flex;
+    flex-wrap:wrap;
+    border:2px solid black;
+}
+
+.square{
+    box-sizing:border-box;
+    border:1px solid #ddd;
+}
